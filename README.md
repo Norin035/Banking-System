@@ -3,38 +3,40 @@ A menu-driven banking program written in Python using object-oriented programmin
 
 I built the first version in March 2025 to practise classes and methods, then upgraded it with an interactive menu and input validation.
 
-Features
-Deposit money into the account
-Withdraw a chosen amount, or withdraw all of the balance
-Check balance at any time
-Overdraft protection: withdrawals larger than the balance are refused
-Input validation: negative or zero amounts and non-numeric input are rejected without crashing
-Interactive menu that keeps running until the user chooses Exit
+##Features
+- Deposit money into the account
+- Withdraw a chosen amount, or withdraw all of the balance
+- Check balance at any time
+- Overdraft protection: withdrawals larger than the balance are refused
+- Input validation: negative or zero amounts and non-numeric input are rejected without crashing
+- Interactive menu that keeps running until the user chooses Exit
 
-Technologies
-Python 3 (no external libraries)
-Concepts Practised
-Classes, objects and the __init__ method
-Methods that change and read an object's state (self.balance)
-Conditional logic (if / elif / else)
-Loops (while True) for a menu that repeats
-Error handling with try / except
-Separating the account logic from the user interface
-f-strings for formatted output
+##Technologies
+- Python 3 (no external libraries)
+- Concepts Practised
+- Classes, objects and the __init__ method
+- Methods that change and read an object's state (self.balance)
+- Conditional logic (if / elif / else)
+- Loops (while True) for a menu that repeats
+- Error handling with try / except
+- Separating the account logic from the user interface
+- f-strings for formatted output
 
-How to Run
-Install Python 3.
-Clone this repository:
-bash
+###How to Run
+1. Install Python 3.
+2. Clone this repository:
+```bash
 git clone https://github.com/Norin035/Banking-System.git
 cd Banking-System
-Run the program (replace main.py with your file name if it is different):
-bash
+```
+3. Run the program (replace main.py with your file name if it is different):
+```bash
 python main.py
+```
 
-Example Session
+###Example Session
 
-===== Banking System =====
+**===== Banking System =====**
 1. Deposit
 2. Withdraw
 3. Withdraw all
@@ -73,19 +75,19 @@ Choose an option (1-5): 5
 
 Thank you for banking with us. Goodbye!
 
-What I Learned
+##What I Learned
 
-How to design a class that keeps data together with the actions that use it
+- How to design a class that keeps data together with the actions that use it
 
-How to protect a program from invalid input and unexpected user behaviour
+- How to protect a program from invalid input and unexpected user behaviour
 
-How to test a program by trying normal and unusual cases, such as overdrawing or typing letters instead of numbers
+- How to test a program by trying normal and unusual cases, such as overdrawing or typing letters instead of numbers
 
-Planned Improvements
+##Planned Improvements
 
-Support multiple accounts with a PIN
+1. Support multiple accounts with a PIN
 
-Save data to a file so the balance is kept between runs
+2. Save data to a file so the balance is kept between runs
 
 Add a transaction history
 Add automated tests
