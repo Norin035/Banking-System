@@ -10,6 +10,7 @@ Check balance at any time
 Overdraft protection: withdrawals larger than the balance are refused
 Input validation: negative or zero amounts and non-numeric input are rejected without crashing
 Interactive menu that keeps running until the user chooses Exit
+
 Technologies
 Python 3 (no external libraries)
 Concepts Practised
@@ -20,6 +21,7 @@ Loops (while True) for a menu that repeats
 Error handling with try / except
 Separating the account logic from the user interface
 f-strings for formatted output
+
 How to Run
 Install Python 3.
 Clone this repository:
@@ -29,6 +31,7 @@ cd Banking-System
 Run the program (replace main.py with your file name if it is different):
 bash
 python main.py
+
 Example Session
 ===== Banking System =====
 1. Deposit
@@ -57,6 +60,7 @@ Total balance: $0.00
 
 Choose an option (1-5): 5
 Thank you for banking with us. Goodbye!
+
 What I Learned
 How to design a class that keeps data together with the actions that use it
 How to protect a program from invalid input and unexpected user behaviour
