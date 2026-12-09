@@ -33,6 +33,7 @@ bash
 python main.py
 
 Example Session
+
 ===== Banking System =====
 1. Deposit
 2. Withdraw
@@ -41,33 +42,51 @@ Example Session
 5. Exit
 
 Choose an option (1-5): 1
+
 Amount to deposit: $1000
+
 $1,000.00 has been deposited into your account!
 
 Choose an option (1-5): 2
+
 Amount to withdraw: $10000
+
 Your balance is too low to withdraw $10,000.00.
+
 Total balance: $1,000.00
 
 Choose an option (1-5): 2
+
 Amount to withdraw: $100
+
 $100.00 has been withdrawn from your account!
+
 Total balance: $900.00
 
 Choose an option (1-5): 3
+
 $900.00 has been withdrawn from your account (all!)
+
 Total balance: $0.00
 
 Choose an option (1-5): 5
+
 Thank you for banking with us. Goodbye!
 
 What I Learned
+
 How to design a class that keeps data together with the actions that use it
+
 How to protect a program from invalid input and unexpected user behaviour
+
 How to test a program by trying normal and unusual cases, such as overdrawing or typing letters instead of numbers
+
 Planned Improvements
+
 Support multiple accounts with a PIN
+
 Save data to a file so the balance is kept between runs
+
 Add a transaction history
 Add automated tests
 Author
